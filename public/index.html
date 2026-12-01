@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <title>whosthere? — SA-MP player checker</title>
+  <meta name="description" content="Check whether a player is online on your SA-MP server.">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="whosthere home">
+        <span class="brand-mark">w?</span>
+        <span>whosthere<span class="accent">?</span></span>
+      </a>
+      <span class="top-label"><i></i> SA-MP PLAYER CHECKER</span>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> LOS SANTOS, ONLINE?</div>
+      <h1>Is he <span>there?</span></h1>
+      <p class="intro">Look up a nickname and check if they're currently playing on the server.</p>
+
+      <form id="search-form" class="search-card">
+        <label for="nickname">PLAYER NICKNAME</label>
+        <div class="search-row">
+          <div class="input-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+            <input id="nickname" name="nickname" maxlength="24" placeholder="e.g. Cali_Haze" autocomplete="off" required>
+          </div>
+          <button id="search-button" type="submit"><span>Search player</span><b>↗</b></button>
+        </div>
+        <div class="hint">Search is exact and ignores uppercase/lowercase differences.</div>
+      </form>
+
+      <section id="result" class="result hidden" aria-live="polite"></section>
+    </section>
+
+    <section class="server-panel">
+      <div class="panel-heading">
+        <div>
+          <div class="section-kicker">SERVER CONNECTION</div>
+          <h2>Server overview</h2>
+        </div>
+        <span class="live-pill"><i></i> QUERY ON SEARCH</span>
+      </div>
+      <div id="server-info" class="server-info">
+        <div class="empty-server">
+          <span class="server-icon">⌁</span>
+          <span>Server details will appear after your first search.</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>whosthere? <span class="muted">/</span> made for SA-MP players</span>
+      <span class="footer-note">STATUS IS BASED ON THE SERVER'S QUERY RESPONSE</span>
+    </footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

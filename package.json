@@ -1,0 +1,9 @@
+{
+  "name": "whosthere-hzg-checker",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Minimal SA-MP player status checker for HZG",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
